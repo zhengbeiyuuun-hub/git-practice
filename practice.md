@@ -6,7 +6,7 @@ Owner: zhengbeiyuuun-hub
 
 Goal: Learn Git branches and pull requests.
 
-Collaboration plan: Siriii1202 proposes reviewing changes together before merging.
+Collaboration plan: Review changes together and run checks before merging.
 
 
 
@@ -15,10 +15,7 @@ Collaboration plan: Siriii1202 proposes reviewing changes together before mergin
 
 
 1. Create a feature branch.
-
 2. Commit meaningful changes.
-
 3. Open a pull request and check the differences.
-
 4. Merge the pull request and sync main.
 
