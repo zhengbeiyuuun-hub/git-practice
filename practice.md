@@ -6,7 +6,7 @@ Owner: zhengbeiyuuun-hub
 
 Goal: Learn Git branches and pull requests.
 
-Collaboration plan: Run checks before merging.
+Collaboration plan: Review changes together and run checks before merging.
 
 
 
